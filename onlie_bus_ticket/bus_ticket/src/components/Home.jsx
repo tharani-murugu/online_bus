@@ -13,9 +13,9 @@ const Home = () => {
   return (
     <div
       style={{
-        maxWidth: "900px",
-        margin: "50px auto",
-        padding: "20px",
+        maxWidth: "600px",
+        margin: "40px auto",
+        padding: "10px",
         lineHeight: "1.7",
         fontFamily: "Arial, sans-serif",
         textAlign: "center",

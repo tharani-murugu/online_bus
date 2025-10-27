@@ -1,15 +1,20 @@
+
 {
   "name": "bus_ticket",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://github.com/tharani-murugu/online_bus/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "jspdf": "^3.0.3",
     "react": "^18.x.x",
     "react-dom": "^18.x.x",
@@ -26,4 +31,6 @@
     "globals": "^16.4.0",
     "vite": "^7.1.7"
   }
+  
 }
+
